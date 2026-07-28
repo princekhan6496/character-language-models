@@ -30,7 +30,9 @@ character-language-models/
 ├── bigram/
 │   ├── Bigram.ipynb
 │   └── working.md
-│
+├── MLP/
+│   ├── MLP.ipynb
+│   └── working.md
 └── assets
     └── names.txt
 ```

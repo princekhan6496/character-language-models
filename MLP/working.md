@@ -1,9 +1,6 @@
 # Multilayer Perceptron (MLP) Character Language Model
 
 A character-level neural language model that predicts the next character using a fixed-length context window and a Multilayer Perceptron (MLP). This implementation extends the Bigram model by learning distributed character embeddings and nonlinear relationships between characters.
-
-> **Note:** This implementation is based on concepts presented in Andrej Karpathy's *Neural Networks: Zero to Hero* series and is recreated for learning and educational purposes.
-
 ---
 
 ## Overview
